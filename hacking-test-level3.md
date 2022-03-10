@@ -2,21 +2,13 @@ Welcome to the hackingtest wiki!
 
 Important Tip.
 
-The level is advanced level.
-Inge's Anagram Generator
-Anagram generator
-Dictionary statistics
-Links
-About
-Inge's Anagram Generator
-Create anagrams in Danish, English, French, German, Italian, Norwegian (bokmål and nynorsk), Spanish or Swedish.
+The most important clue
+If you rearrange these three letters
+You can go to the next stage.
+
+Don't forget the numbers in the first problem, Hacking Test Level 20.
 
 
-English
-hackertest.net
-❯ Options
-Stopped at 10000 anagrams after 0.2 seconds
-Anagrams of "hackertest.net"
 Anett sketcher
 Crete Tashkent
 catheters Kent
@@ -10017,80 +10009,6 @@ ak Chen terse tt
 ak Chen trees tt
 ak Cher ET tents
 ak Cher est nett
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
